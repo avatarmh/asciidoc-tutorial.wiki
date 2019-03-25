@@ -1,0 +1,24 @@
+=== An AsciiDoc Tutorial
+==== Based on an OMSCS 6440 Intro to Health Informatics Stretch #3 Assignment                              
+Miriam Heller (c) 2019                                     
+Version 1.0, March 25, 2019                                             
+
+:sectnums:                                                          
+:toc:                                                               
+:toclevels: 4                                                       
+:toc-title: My Content                                              
+:experimental:                                                      
+:description: Example AsciiDoc document                             
+:keywords: AsciiDoc                                                 
+:imagesdir: ./img                                                   
+
+This is the optional preamble (an untitled section body). Useful for
+writing simple sectionless documents consisting only of a preamble.
+
+== First section
+
+Some text
+
+== Second section
+
+More test
